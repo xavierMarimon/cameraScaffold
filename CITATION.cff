@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper below."
+title: "cameraScaffold: a low-cost imaging platform for scaffold surface macrotopography"
+abstract: >-
+  Hardware designs, MATLAB source code and parameter settings for a low-cost,
+  semi-automated imaging platform that quantifies pore number, area, perimeter and
+  compactness from a single zenithal image of a 3D-printed scaffold.
+type: software
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/xavierMarimon/cameraScaffold"
+authors:
+  - family-names: Marimon
+    given-names: Xavier
+    affiliation: "Universitat Politècnica de Catalunya (UPC-Barcelona TECH)"
+    email: xavier.marimon@upc.edu
+  - family-names: Saman-Sakkal
+    given-names: Eduardo
+    affiliation: "University College Dublin"
+  - family-names: Rodríguez
+    given-names: Raquel
+    affiliation: "Institut d'Investigació i Innovació Parc Taulí (I3PT)"
+  - family-names: Portela
+    given-names: Alexandre
+    affiliation: "Universitat Internacional de Catalunya"
+  - family-names: Cerrolaza
+    given-names: Miguel
+    affiliation: "Valencian International University (VIU)"
+  - family-names: Mateos
+    given-names: Miguel Angel
+    affiliation: "Universitat Internacional de Catalunya"
+  - family-names: Pérez-Antoñanzas
+    given-names: Román
+    affiliation: "Universitat Internacional de Catalunya"
+keywords:
+  - tissue engineering
+  - scaffolds
+  - image processing
+  - shape fidelity
+  - compactness
+  - 3D printing
+  - Raspberry Pi
+preferred-citation:
+  type: article
+  title: >-
+    A Low-Cost Imaging Platform for Quantitative Characterisation of Scaffold Surface
+    Macrotopography, with Potential Application in Craniofacial Tissue Engineering
+  journal: "Medical & Biological Engineering & Computing"
+  year: 2026
+  authors:
+    - family-names: Marimon
+      given-names: Xavier
+    - family-names: Saman-Sakkal
+      given-names: Eduardo
+    - family-names: Rodríguez
+      given-names: Raquel
+    - family-names: Portela
+      given-names: Alexandre
+    - family-names: Cerrolaza
+      given-names: Miguel
+    - family-names: Mateos
+      given-names: Miguel Angel
+    - family-names: Pérez-Antoñanzas
+      given-names: Román
